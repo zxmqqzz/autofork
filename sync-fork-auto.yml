@@ -2,9 +2,9 @@ name: 自动同步Fork
 
 on:
   workflow_dispatch:   # 手动触发，推荐
-  # schedule:
-  #   - cron: '0 0 * * *'  # 可选：每天 UTC 00:00 自动同步
-
+   schedule:
+     - cron: '0 16 * * *' # 每天 UTC 时间 16:00（即北京时间凌晨 00:00）运行一次
+     
 jobs:
   sync-fork:
     runs-on: ubuntu-latest
